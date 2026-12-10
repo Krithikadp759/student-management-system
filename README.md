@@ -5,16 +5,16 @@ A full-stack CRUD application built with **Java 17, Spring Boot, Spring Data JPA
 ## Application Screenshots
 
 ### 1. Home Page
-![Home Page](screenshots/home-page.png)
+![Home Page](student-management-fullstack/Screenshots/home-page.png)
 
 ### 2. Student List
-![Student List](screenshots/student-list.png)
+![Student List](student-management-fullstack/Screenshots/student-list.png)
 
 ### 3. Search Feature
-![Search Feature](screenshots/search-feature.png)
+![Search Feature](student-management-fullstack/Screenshots/search-features.png)
 
-### 4. Edit Student Feature
-![Edit Student](screenshots/edit-features.png)
+### 4. Edit Feature
+![Edit Feature](student-management-fullstack/Screenshots/edit-features.png)
 
 ## Project structure
 ```text
