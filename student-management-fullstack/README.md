@@ -2,13 +2,19 @@
 
 A full-stack CRUD application built with **Java 17, Spring Boot, Spring Data JPA, MySQL, React, Vite and Axios**.
 
-## Features
-- Add, view, edit and delete student records
-- Search students by name or email
-- Store student name, email, course and study year
-- RESTful API with request validation
-- Responsive React interface
-- MySQL persistence through Spring Data JPA
+## Application Screenshots
+
+### 1. Home Page
+![Home Page](screenshots/home-page.png)
+
+### 2. Student List
+![Student List](screenshots/student-list.png)
+
+### 3. Search Feature
+![Search Feature](screenshots/search-feature.png)
+
+### 4. Edit Student Feature
+![Edit Student](screenshots/edit-features.png)
 
 ## Project structure
 ```text
